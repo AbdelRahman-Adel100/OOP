@@ -17,7 +17,28 @@
              Here Customer is class so when a Customer variable is copied into another variable both variables point to the same object in memory
             If one variable modifies the object the changes are reflected in both variables (class is a reference type)
             */
-             #endregion
+            #endregion
+            #endregion
+
+            #region Part01
+            #region Question02
+
+            //a) Identify at least three problems with this design from an encapsulation perspective.
+            /*
+             1. The fields of the class are public which allows direct access to the internal state of the object
+             2. There are no getter or setter methods to control access to the fields
+             3. The class does not enforce any validation or constraints on the data being set
+             */
+
+            //b) How can private fields and public properties improve this design?
+
+            /*
+             public field allow anyone to control the internal objects, But private field can encapsulate internal objects
+            
+            properties can make validation and control access (Setters and Getters)
+
+            */
+            #endregion
             #endregion
 
         }
