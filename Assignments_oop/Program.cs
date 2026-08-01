@@ -4,6 +4,7 @@
     {
         static void Main(string[] args)
         {
+
             #region Part01
             #region Question01
             //a. What happens when a DeliveryAddress variable is copied into another variable and the copy is modified?
@@ -18,9 +19,6 @@
             If one variable modifies the object the changes are reflected in both variables (class is a reference type)
             */
             #endregion
-            #endregion
-
-            #region Part01
             #region Question02
 
             //a) Identify at least three problems with this design from an encapsulation perspective.
@@ -38,6 +36,36 @@
             properties can make validation and control access (Setters and Getters)
 
             */
+
+            #endregion
+            #endregion
+
+            #region Part02
+
+            #region DeliveryAddress struct
+
+            // copy DeliveryAddress struct
+
+            DeliveryAddress mainaddress = new DeliveryAddress
+            {
+                Street = "Main Street",
+                City = "Alexandria",
+                BuildingNumber = 12
+            };
+            DeliveryAddress copyaddress = mainaddress;
+
+            Console.WriteLine($"Main Address: {mainaddress.Street} {mainaddress.City}, {mainaddress.BuildingNumber}"); //It will print: Main Street Alexandria, 12
+
+
+            copyaddress.Street = "Tahrir";
+            copyaddress.City = "Cairo";
+            copyaddress.BuildingNumber = 456;
+
+
+            Console.WriteLine($"Copy Address: {copyaddress.Street} {copyaddress.City}, {copyaddress.BuildingNumber}"); //It will print: Tahrir Cairo, 456
+
+
+
             #endregion
             #endregion
 
