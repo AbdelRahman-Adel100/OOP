@@ -17,9 +17,9 @@ namespace Assignments_oop
             this.BuildingNumber = buildingNumber;
         }
 
-        public static string GetFullAddress(string street, string city, int buildingNumber)
+        public string GetFullAddress ()
         {
-            return $" {buildingNumber} {street}, {city}";
+            return $" {BuildingNumber} {Street}, {City}";
 
         }
     }
