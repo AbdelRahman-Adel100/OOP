@@ -15,6 +15,25 @@
 
             #endregion
 
+            #region Question02
+            /*
+
+              a) Which class is the parent class?
+              Shipment Class
+
+              b) Which class is the child class?
+              ExpressShipment Class
+
+              c) What members are inherited by ExpressShipment?
+              TrackingCode 
+
+              d) Why is inheritance better than duplicating the same code in multiple classes?
+              Inheritance allows for code reuse (Code Reusability), making the code more maintainable and easier to understand and reduce rebeating code in multiple classes
+              */
+
+
+            #endregion
+
             #endregion
         }
     }
