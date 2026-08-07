@@ -90,7 +90,20 @@ namespace Assignments_oop
                 deliveryFee = newFee;
         }
 
-        public void PrintShipment()
+        public void UpdateWeight(decimal newWeight)
+        {
+            if (newWeight > 0)
+                weight = newWeight;
+        }
+        public void UpdateWeight(decimal mainWeight, decimal packingWeight)
+        {
+            if (mainWeight > 0 && packingWeight >= 0)
+                weight = mainWeight + packingWeight;
+
+        }
+
+
+        public virtual void PrintShipment()
         {
             Console.WriteLine($"Tracking Code : {TrackingCode}");
             Console.WriteLine($"Description : {Description}");

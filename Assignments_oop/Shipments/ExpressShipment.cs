@@ -24,5 +24,13 @@ namespace Assignments_oop
         {
             ExtraFee = extraFee;
         }
+
+        public override void PrintShipment()
+        {
+            Console.WriteLine("Express Shipment");
+            base.PrintShipment();
+            Console.WriteLine($"Extra Fee : {ExtraFee} EGP");
+            Console.WriteLine($"Estimated Cost : {EstimatedCost} EGP");
+        }
     }
 }
