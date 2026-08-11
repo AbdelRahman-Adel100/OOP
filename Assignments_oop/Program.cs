@@ -1,4 +1,7 @@
-﻿namespace Assignments_oop
+﻿using Assignments_oop.Delivery;
+using Assignments_oop.Shipments;
+
+namespace Assignments_oop
 {
     internal class Program
     {
@@ -32,6 +35,44 @@
             c)  Can a class inherit from multiple abstract classes? Can it implement multiple interfaces?
             -> No, a class cannot inherit from multiple abstract classes (C# does not support multiple inheritance), but it can implement multiple interfaces
              */
+
+            #endregion
+
+            #region Part02
+
+            DeliveryAddress standardAddress = new DeliveryAddress("Cairo", "standardStreet", 45);
+            DeliveryAddress expressAddress = new DeliveryAddress("Alex", "expressStreet", 60);
+            DeliveryAddress internationalAddress = new DeliveryAddress("Germany", "internationalStreet", 100);
+
+            StandardShipment standard = new StandardShipment("SH001", "Laptop", 500, 95m, standardAddress);
+            ExpressShipment express = new ExpressShipment("SH002", "Phones", 50, 100m, expressAddress, 7800m);
+            InternationalShipment international = new InternationalShipment("SH003", "Cars", 52500, 8900m, internationalAddress, "America", 70000m);
+
+
+            DeliveryCenter center = new DeliveryCenter("Delivery Center name");
+            Console.WriteLine($"Delivery Center: {center.CenterName}");
+
+            center.AddShipment(standard);
+            center.AddShipment(express);
+            center.AddShipment(international);
+
+            standard.PrintShipment();
+            express.PrintShipment();
+            international.PrintShipment();
+            Console.WriteLine("========================================");
+            Console.WriteLine("Tracking Status: \n");
+            center.PrintTrackingStatuses();
+            Console.WriteLine("========================================");
+            Console.WriteLine("Insurance: \n");
+
+            DeliveryReport report = new DeliveryReport();
+            report.PrintInsurance(standard);
+            report.PrintInsurance(express);
+            report.PrintInsurance(international);
+
+            Console.WriteLine(" ");
+            Console.WriteLine("Interface Polymorphism Demonstrated Successfully.");
+        
 
             #endregion
 
